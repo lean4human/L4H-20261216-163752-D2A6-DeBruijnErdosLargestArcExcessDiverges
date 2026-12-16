@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-163752-D2A6-DeBruijnErdosLargestArcExcessDiverges",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "8f8c686eb89f03057379016a3f78a0b0d6f446553a352bf35517f9a0718d2a4d",
+      "source": {
+        "revision": "ce392319e1cfaf6fe49be404e3989003538c144c",
+        "path": "README.md",
+        "sha256": "a6308636beda577ab3016927bc65a6a540a6d78e58967b2f69d169a8b0aa86ba",
+        "authors": [
+          "N. G. de Bruijn",
+          "Paul Erdős"
+        ],
+        "locator": "Section 6, p. 17 (parallel p. 49), first expression in the conjecture, in the normalization explicitly restated by Korsky v2, §1, pp. 2–3. Definitions in §1, p. 14 (parallel p. 46).",
+        "prior_credit": "De Bruijn and Erdős proved the lower bound in equation (3.3). Samuel Korsky states the normalized divergence explicitly and proves its affirmative answer in arXiv:2609.07196v2, Theorem 1.1 and §8, using Halász’s planar discrepancy theorem."
+      },
+      "reading": {
+        "en": {
+          "statement": "Define the optimal constant by\n\n$$\\Lambda_r=\\inf_a\\limsup_{n\\to\\infty} nM_n^{(r)}(a).$$\n\nThe excess $\\Lambda_r-r$ tends to $+\\infty$ as $r$ runs through the positive integers. Equivalently, for every real $K$ there exists an integer $R\\ge1$ such that $\\Lambda_r>r+K$ for every integer $r\\ge R$.",
+          "title": "De Bruijn and Erdős’s conjecture on divergence of the largest consecutive-arc excess",
+          "value": "Formalize the lower bound on the optimal maximal arc span after subtracting the average baseline, with a threshold uniform over sequences."
+        },
+        "zh": {
+          "statement": "定义最优常数\n\n$$\\Lambda_r=\\inf_a\\limsup_{n\\to\\infty} nM_n^{(r)}(a).$$\n\n当正整数 $r$ 趋于无穷时，超额 $\\Lambda_r-r$ 趋于 $+\\infty$。等价地，对每个实数 $K$，存在正整数 $R$，使每个整数 $r\\ge R$ 都满足 $\\Lambda_r>r+K$。",
+          "title": "德布鲁因–埃尔德什关于圆周最大连续弧长超额趋于无穷的猜想",
+          "value": "形式化最优最大弧长扣除平均基准后的渐近下界，并固定对所有点列适用的阈值。"
+        }
+      }
+    }
+  }
 }
